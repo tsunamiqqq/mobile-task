@@ -1,0 +1,12 @@
+name: user_settings_manager
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+
+environment:
+  sdk: '^3.13.0'
+
+flutter:
+  uses-material-design: true
